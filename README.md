@@ -12,17 +12,17 @@ This repository was created from the **JRC-AI GitHub Template** for projects by 
 ## Quick start
 
 1. Click **Use this template** → **Create a new repository** (under the JRC-AI organization).
-2. Replace placeholders: `YOUR-PROJECT-NAME`, `YOUR-TEAM`, contact emails.
-3. Review **License** (below) and adjust if your project needs a different model.
-4. Push your code and enable GitHub Actions on first commit.
+2. Replace placeholders: `YOUR-PROJECT-NAME`, `YOUR-TEAM` if you are within a team in the organization, and contact emails.
+3. Review **License** (below) and adjust if your project needs a different license.
+4. Push your code and, if needed, enable GitHub Actions on the first commit.
 
 ---
 
 ## Join the JRC-AI organization (GitHub)
 
-1. **Create/prepare a GitHub account** (enable **2-factor authentication**).
+1. **Create/prepare a GitHub account** (better to enable **2-factor authentication** for further security).
 2. **Send your GitHub username** to your project PI/manager or **org admin**
-   (`majed.alshaibani@kfupm.edu.sa`), requesting membership and the team(s) you should join.
+   (`majed.alshaibani@kfupm.edu.sa`), requesting membership and the team(s) you should join (if required).
 3. **Accept the invitation** you receive by email/GitHub notifications.
 4. In **Settings → Organizations → JRC-AI → People**, set your **organization visibility** to public or private as appropriate.
 5. Join the relevant **Teams** for repository access.
@@ -35,7 +35,7 @@ This repository was created from the **JRC-AI GitHub Template** for projects by 
 
 **Prerequisites**
 
-* You are an **Owner** or **Admin** of the source repository.
+* You are an **Owner** or have **Admin** privileges of the source repository.
 * You’ve enabled **2-factor authentication**.
 * There are **no pending transfers** or **name conflicts** in the destination org.
 
@@ -47,13 +47,12 @@ This repository was created from the **JRC-AI GitHub Template** for projects by 
 
 3. After transfer, review:
 
-   * **Visibility**: public / internal / private
-   * **Default branch** and **branch protection** rules
-   * **Teams & permissions** (read/write/maintain/admin)
-   * **Secrets / variables** (recreate **Actions secrets** under the org repo)
-   * **Webhooks** and **environments**
-   * **Topic tags** (e.g., `jrc-ai`, `pmsm`, `fault-diagnosis`)
+   * **Repo Visibility**: public / internal / private.
+   * **Default branch** and **branch protection** rules if needed.
+   * **Teams & permissions** (read/write/maintain/admin) if required.
+   * **Secrets / variables** (recreate **Actions secrets** under the org repo) for required CI/CD pipelines.
    * **Repository description** and **URL**
+   * Make sure to add the primary point of contact (You and your team who worked on research the repo is associated with) in the README.md.
 
 4. Locally, update your remote:
 
@@ -67,15 +66,12 @@ This repository was created from the **JRC-AI GitHub Template** for projects by 
 ## License (read first)
 
 * **Code**: Licensed under **PolyForm Noncommercial 1.0.0**.
-
   * Free for **academic, research, and personal** (noncommercial) use.
   * **Commercial / production / monetized** use requires a separate agreement.
   * Keep copyright and license notices.
-* **Data**: Default **CC BY 4.0** (attribution required).
-* **Models**: Default **OpenRAIL-M** (responsible-use restrictions).
+* **Data and Models**: Default **PolyForm Noncommercial 1.0.0**. It should follow similar constraints to the code.
 
-For commercial licensing or exceptions, contact **[licensing@jrc-ai.example](mailto:licensing@jrc-ai.example)**.
-See `LICENSE`, `LICENSE-DATA`, `LICENSE-MODEL`, and `DISCLAIMER.md` for authoritative terms.
+For commercial licensing or exceptions, contact **[jrc-ai@kfupm.edu.sa](mailto:jrc-ai@kfupm.edu.sa)**.
 
 > **You may build on top of this work** under the above terms. **Please cite it** in academic outputs (see below). Commercial users must contact the center for a license.
 
@@ -104,7 +100,7 @@ If the repository accompanies a **published paper**, include the paper’s BibTe
 
 **1) Requirements / dependencies**
 
-* Provide **Python runtime** requirements in `requirements.txt` and dev tools in `requirements-dev.txt`.
+* For example, if the project uses Python, provide **Python runtime** requirements in `requirements.txt` and dev tools in `requirements-dev.txt`.
   Example (edit to fit your project):
 
   ```text
@@ -138,7 +134,7 @@ conda activate jrc-ai-env
 
 **3) How to run**
 
-Include a minimal runnable example:
+It is highly recommended to include a minimal runnable example for reproduction:
 
 ```bash
 python -m src.jrc_ai_template   # or: python scripts/train.py --config configs/base.yaml
@@ -159,8 +155,8 @@ python -m src.jrc_ai_template   # or: python scripts/train.py --config configs/b
 **5) Secrets & credentials**
 
 * **Never commit secrets** (passwords, API keys, tokens).
-* Use `.env` files locally (already git-ignored) and **GitHub Actions Secrets** for CI.
-* Rotate keys that are accidentally exposed and open an incident to `security@jrc-ai.example`.
+* Use `.env` files locally (already git-ignored) and **GitHub Actions Secrets** for CI. Make sure to ignore this file if you are using a custom .gitignore.
+* Rotate/change secret keys that are accidentally exposed.
 
 **6) Data & models**
 
@@ -175,7 +171,7 @@ python -m src.jrc_ai_template   # or: python scripts/train.py --config configs/b
 
 **8) Structure & docs**
 
-Keep the standard layout:
+It is recommended to share the repo structure to ease the getting-started phase. You can follow this standard layout:
 
 ```
 .
@@ -191,7 +187,7 @@ Keep the standard layout:
 └── requirements.text         # requirements to run the present project
 ```
 
-Add a short **project overview**, **roadmap**, and **limitations** in this README.
+Bonus: Add a short **project overview**, **roadmap**, and **limitations** in this README.
 
 ---
 
@@ -199,14 +195,7 @@ Add a short **project overview**, **roadmap**, and **limitations** in this READM
 
 * **Stage**: draft / alpha / beta / stable (choose one).
 * **Maintainers**: `@github-handle1`, `@github-handle2` (team: `@JRC-AI/<team>`).
-* **Contact**: [majed.alshaibani@kfupm.edu.sa](mailto:majed.alshaibani@kfupm.edu.sa)
-
----
-
-## Security
-
-Please **do not** disclose vulnerabilities publicly.
-Report privately to **[majed.alshaibani@kfupm.edu.sa](mailto:majed.alshaibani@kfupm.edu.sa)**. See `SECURITY.md`.
+* **Further Contact**: [jrc-ai@kfupm.edu.sa](mailto:jrc-ai@kfupm.edu.sa)
 
 ---
 
