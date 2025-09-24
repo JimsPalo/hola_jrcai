@@ -43,7 +43,7 @@ This repository was created from the **JRC-AI GitHub Template** for projects by 
 
 1. In the source repo: **Settings → General → Danger Zone → Transfer ownership**.
 
-2. Enter the destination: `SDAIA-KFUPM-JRC-AI/<new-repo-name>` and confirm.
+2. Enter the destination: `KFUPM-JRCAI/<new-repo-name>` and confirm.
 
 3. After transfer, review:
 
